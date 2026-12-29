@@ -1,0 +1,11 @@
+{
+  "baseFontSizeAction": true,
+  "cssTheme": "Discordian",
+  "enabledCssSnippets": [
+    "ryoku"
+  ],
+  "monospaceFontFamily": "DankMono Nerd Font",
+  "showRibbon": true,
+  "showViewHeader": false,
+  "textFontFamily": "DankMono Nerd Font"
+}
